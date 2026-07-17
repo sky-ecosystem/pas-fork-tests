@@ -1,0 +1,8 @@
+[submodule "lib/pas"]
+	path = lib/pas
+	url = git@github.com:sky-ecosystem/pas.git
+	branch = support-starting-paused
+[submodule "lib/pas-timelock-calldata-generator"]
+	path = lib/pas-timelock-calldata-generator
+	url = https://github.com/sky-ecosystem/pas-timelock-calldata-generator.git
+	branch = dev
