@@ -1,0 +1,9 @@
+pas/=lib/pas/
+pas-timelock-calldata-generator/=lib/pas-timelock-calldata-generator/
+dss-test/=lib/pas/lib/dss-test/src/
+dss-interfaces/=lib/pas/lib/dss-test/lib/dss-interfaces/src/
+forge-std/=lib/pas/lib/forge-std/src/
+@openzeppelin/contracts/=lib/pas/lib/openzeppelin-contracts/contracts/
+openzeppelin-contracts/=lib/pas/lib/openzeppelin-contracts/
+lib/pas/:src/=lib/pas/src/
+lib/pas/:deploy/=lib/pas/deploy/
